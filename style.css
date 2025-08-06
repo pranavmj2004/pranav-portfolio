@@ -1,0 +1,139 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#container{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 20px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.list-items{
+    list-style: none;
+    display: inline;
+    margin: 0px 20px;
+}
+.links{
+    text-decoration: none;
+    color: blueviolet;
+    font-weight: 600;
+}
+.links:hover{
+    text-decoration: underline;
+    color: red;
+}
+.home-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+}
+#download{
+    text-decoration: none;
+    background-color: black;
+    text-align: center;
+    color: aliceblue;
+    border-radius: 60px;
+
+}
+.home-images{
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+#front-img:hover{
+    transform: translate(10px, -10px) scale(1.05);
+}
+#front-img{
+    width: 250px;
+}
+.description{
+    max-width: 6000px;
+}
+.description h2{
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.description p{
+    margin-top: 20px;
+    font-size: 30px;
+    font-family: monospace;
+}
+#download{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px;
+}
+#download:hover{
+    color: aqua;
+}
+.sec-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    gap: 40px;
+}
+.skills h2, .edu h2{
+    padding: 35px;
+    text-align: center;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.divider{
+    width: 2px;
+    background-color: rgba(0, 0, 0, 0.503);
+    height: 40rem;
+}
+.skills h3, .edu h3{
+    padding: 15px;
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.list{
+    list-style: none;
+    text-align: left;
+    font-size: 20px;
+    padding: 10px;
+    font-family: monospace;
+}
+#icon-skill{
+    width: 100%;
+    height: 100%;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+}
+.foot h2{
+    color: white;
+      padding: 35px;
+    text-align: center;
+    font-size: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.foot-icons{
+   margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 30px;
+}
+.foot-icons a{
+    font-size: 30px;
+    color: rgb(255, 253, 253);
+    border-radius: 50%;
+    align-items: center;
+}
+.foot-icons a:hover{
+    color: rgb(193, 226, 5);
+}
